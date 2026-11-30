@@ -1,0 +1,356 @@
+{
+ "brand": "flo",
+ "name": "flo",
+ "logo": "/brands/flo/lg_flo.webp",
+ "logoHeight": 40,
+ "amazonStore": "https://www.amazon.ae/stores/page/9C28D6CA-2D92-4225-9231-C7D66E380DAF",
+ "theme": {
+  "accent": "#3E8E2E",
+  "accentDark": "#2F6F22",
+  "tint": "#F2F7EF",
+  "ink": "#1E1A16",
+  "body": "#3A342E",
+  "font": "Poppins",
+  "headingWeight": "700",
+  "radius": 18,
+  "buttonShape": "pill",
+  "maxWidth": 1200
+ },
+ "contact": {
+  "whatsapp": "971589661171",
+  "whatsappDisplay": "+971 58 966 1171",
+  "email": "",
+  "deliveryNote": "Across the UAE"
+ },
+ "nav": {
+  "show": "yes",
+  "sticky": "yes",
+  "cta": "Trade enquiry",
+  "amazonLabel": "Amazon store"
+ },
+ "footer": {
+  "text": "flo. Home care, laundry and kitchen products, UAE.",
+  "showAmazon": "yes"
+ },
+ "seo": {
+  "title": "flo | Trusted clean, every day",
+  "description": "Floor cleaners, laundry liquids, fabric softeners, hand wash, degreasers, pedal bins and disposables under one brand. Supplied to supermarkets, hotels and offices across the UAE.",
+  "shareImage": ""
+ },
+ "sections": [
+  {
+   "id": "hero",
+   "type": "hero",
+   "visible": true,
+   "background": "tint",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "no",
+   "layout": "text-left",
+   "tagline": "Trusted clean, every day",
+   "title": "Cleaning, laundry and kitchen care for the whole home",
+   "arabic": "نظافة موثوقة كل يوم",
+   "lede": "Floor cleaners, laundry liquids, fabric softeners, hand wash, degreasers, pedal bins and disposables under one brand. Supplied to supermarkets, hotels and offices across the UAE.",
+   "primaryLabel": "Request trade pricing",
+   "secondaryLabel": "Shop on Amazon",
+   "secondaryLink": "https://www.amazon.ae/stores/page/9C28D6CA-2D92-4225-9231-C7D66E380DAF",
+   "imageHeight": 460,
+   "images": [
+    {
+     "src": "/brands/flo/fl_gold.webp",
+     "height": 80
+    },
+    {
+     "src": "/brands/flo/fl_fresh.webp",
+     "height": 86
+    },
+    {
+     "src": "/brands/flo/fl_soft.webp",
+     "height": 82
+    },
+    {
+     "src": "/brands/flo/fl_lav.webp",
+     "height": 78
+    },
+    {
+     "src": "/brands/flo/fl_hand.webp",
+     "height": 54
+    }
+   ]
+  },
+  {
+   "id": "facts",
+   "type": "facts",
+   "visible": true,
+   "background": "white",
+   "padding": "compact",
+   "align": "left",
+   "inMenu": "no",
+   "layout": "row",
+   "items": [
+    {
+     "value": "3 L",
+     "label": "Floor cleaner, detergent and softener"
+    },
+    {
+     "value": "6",
+     "label": "Product categories"
+    },
+    {
+     "value": "5 to 20 L",
+     "label": "Stainless steel pedal bins"
+    },
+    {
+     "value": "English and Arabic",
+     "label": "On every label"
+    }
+   ]
+  },
+  {
+   "id": "categories",
+   "type": "categories",
+   "visible": true,
+   "background": "white",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "yes",
+   "anchor": "categories",
+   "menuLabel": "Categories",
+   "layout": "cards",
+   "title": "Six categories, one supplier",
+   "subtitle": "A store or hotel can cover most of its cleaning and household aisle from a single range.",
+   "items": [
+    {
+     "name": "Floor and surface",
+     "desc": "Gold floor cleaner and multi-purpose bleach, 3 L",
+     "image": "/brands/flo/fl_gold.webp",
+     "link": ""
+    },
+    {
+     "name": "Laundry care",
+     "desc": "Detergent liquid and concentrated fabric softener, 3 L",
+     "image": "/brands/flo/fl_fresh.webp",
+     "link": ""
+    },
+    {
+     "name": "Kitchen care",
+     "desc": "Heavy duty degreaser and lemon cream cleaner",
+     "image": "/brands/flo/fl_degr.webp",
+     "link": ""
+    },
+    {
+     "name": "Hand wash",
+     "desc": "Perfumed hand wash in four scents",
+     "image": "/brands/flo/fl_hand.webp",
+     "link": ""
+    },
+    {
+     "name": "Dustbins and bags",
+     "desc": "Stainless steel pedal bins, 5 L to 20 L",
+     "image": "/brands/flo/fl_bin2.webp",
+     "link": ""
+    },
+    {
+     "name": "Disposables",
+     "desc": "flopack plates, foil and cling film",
+     "image": "/brands/flo/fl_plates.webp",
+     "link": ""
+    }
+   ]
+  },
+  {
+   "id": "range",
+   "type": "products",
+   "visible": true,
+   "background": "tint",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "yes",
+   "anchor": "range",
+   "menuLabel": "Range",
+   "layout": "4",
+   "title": "The range",
+   "subtitle": "A selection of the core lines. Large-format liquids come in 3 litre bottles.",
+   "linkLabel": "View on Amazon",
+   "cardStyle": "plain",
+   "items": [
+    {
+     "name": "Gold floor cleaner, lemon",
+     "size": "3 L",
+     "code": "",
+     "image": "/brands/flo/fl_gold.webp",
+     "link": "https://www.amazon.ae/stores/page/6C60E5B0-8A68-4AA1-8390-ABA5486A293C"
+    },
+    {
+     "name": "Multi-purpose bleach cleaner",
+     "size": "3 L",
+     "code": "",
+     "image": "/brands/flo/fl_bleach.webp",
+     "link": "https://www.amazon.ae/stores/page/6C60E5B0-8A68-4AA1-8390-ABA5486A293C"
+    },
+    {
+     "name": "Laundry detergent liquid, fresh clean",
+     "size": "3 L",
+     "code": "",
+     "image": "/brands/flo/fl_fresh.webp",
+     "link": "https://www.amazon.ae/stores/page/72CF43A5-11E4-4638-A940-3807CFC2D9CB"
+    },
+    {
+     "name": "Laundry detergent liquid, lavender",
+     "size": "3 L",
+     "code": "",
+     "image": "/brands/flo/fl_lav.webp",
+     "link": "https://www.amazon.ae/stores/page/72CF43A5-11E4-4638-A940-3807CFC2D9CB"
+    },
+    {
+     "name": "Concentrated fabric softener",
+     "size": "3 L",
+     "code": "",
+     "image": "/brands/flo/fl_soft.webp",
+     "link": "https://www.amazon.ae/stores/page/72CF43A5-11E4-4638-A940-3807CFC2D9CB"
+    },
+    {
+     "name": "Heavy duty kitchen degreaser",
+     "size": "1 L spray",
+     "code": "",
+     "image": "/brands/flo/fl_degr.webp",
+     "link": "https://www.amazon.ae/stores/page/A3807571-1946-4C33-8D26-F785C811CD62"
+    },
+    {
+     "name": "Multipurpose cream cleaner, lemon",
+     "size": "Squeeze bottle",
+     "code": "",
+     "image": "/brands/flo/fl_cream.webp",
+     "link": "https://www.amazon.ae/stores/page/A3807571-1946-4C33-8D26-F785C811CD62"
+    },
+    {
+     "name": "Perfumed hand wash",
+     "size": "Pump bottle",
+     "code": "",
+     "image": "/brands/flo/fl_hand.webp",
+     "link": "https://www.amazon.ae/stores/page/E79BACFA-254C-475A-865F-47CEEF74DD9D"
+    },
+    {
+     "name": "Della pedal bin",
+     "size": "5 L, white",
+     "code": "",
+     "image": "/brands/flo/fl_bin1.webp",
+     "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+    },
+    {
+     "name": "Luxe pedal bin",
+     "size": "12 L, stainless steel",
+     "code": "",
+     "image": "/brands/flo/fl_bin2.webp",
+     "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+    },
+    {
+     "name": "flopack round plates",
+     "size": "10 inch, pack of 25",
+     "code": "",
+     "image": "/brands/flo/fl_plates.webp",
+     "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+    }
+   ],
+   "note": "Pack sizes and variants as listed on the flo Amazon store. Trade customers can order by carton."
+  },
+  {
+   "id": "business",
+   "type": "lists",
+   "visible": true,
+   "background": "white",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "yes",
+   "anchor": "business",
+   "menuLabel": "For business",
+   "layout": "two-column",
+   "title": "For stores, hotels and offices",
+   "subtitle": "The range covers the cleaning aisle, the laundry room and the pantry, so one account replaces several suppliers.",
+   "leftTitle": "Who we supply",
+   "leftItems": [
+    {
+     "title": "Supermarkets and grocery",
+     "text": "Shelf-ready 3 L liquids, hand wash and bins"
+    },
+    {
+     "title": "Hotels and serviced apartments",
+     "text": "Laundry liquids, softener, floor cleaner and room bins"
+    },
+    {
+     "title": "Offices and schools",
+     "text": "Hand wash, floor cleaner, bins and pantry disposables"
+    },
+    {
+     "title": "Distributors",
+     "text": "Full range for onward supply"
+    }
+   ],
+   "rightTitle": "What trade accounts get",
+   "rightItems": [
+    {
+     "title": "Carton pricing",
+     "text": "Priced on your monthly volume"
+    },
+    {
+     "title": "Mixed cartons",
+     "text": "Combine liquids, bins and disposables in one order"
+    },
+    {
+     "title": "Planogram support",
+     "text": "Advice on which variants to list first"
+    },
+    {
+     "title": "Reseller terms",
+     "text": "Separate pricing for distributors and shops"
+    }
+   ]
+  },
+  {
+   "id": "enquiry",
+   "type": "enquiry",
+   "visible": true,
+   "background": "dark",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "no",
+   "anchor": "enquiry",
+   "layout": "split",
+   "title": "Get trade pricing",
+   "subtitle": "Tell us what you need and roughly how much you use each month. We reply on WhatsApp with carton pricing and delivery terms.",
+   "businessTypes": [
+    "Supermarket or grocery",
+    "Hotel or apartments",
+    "Office or school",
+    "Cleaning or facilities company",
+    "Distributor",
+    "Other"
+   ],
+   "productOptions": [
+    "Floor and surface",
+    "Laundry care",
+    "Kitchen care",
+    "Hand wash",
+    "Dustbins and bags",
+    "Disposables"
+   ],
+   "volumeUnit": "cartons",
+   "buttonLabel": "Send on WhatsApp",
+   "successText": "Thank you. WhatsApp opens in a new tab with your enquiry filled in."
+  },
+  {
+   "id": "amazon",
+   "type": "cta",
+   "visible": true,
+   "background": "white",
+   "padding": "normal",
+   "align": "left",
+   "inMenu": "no",
+   "layout": "boxed",
+   "title": "Buying for home?",
+   "subtitle": "Shop the flo range on Amazon.ae.",
+   "buttonLabel": "Visit the Amazon store",
+   "buttonLink": "https://www.amazon.ae/stores/page/9C28D6CA-2D92-4225-9231-C7D66E380DAF"
+  }
+ ]
+}
