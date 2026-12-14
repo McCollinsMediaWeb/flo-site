@@ -54,8 +54,8 @@
    "primaryLabel": "Request trade pricing",
    "secondaryLabel": "Shop on Amazon",
    "secondaryLink": "https://www.amazon.ae/stores/page/9C28D6CA-2D92-4225-9231-C7D66E380DAF",
-   "desktopBanner": "/brands/flo/hero-desk-banner-2.webp",
-   "mobileBanner": "/brands/flo/hero-mobile-banner.webp",
+   "desktopBanner": "/brands/flo/flo-hero-banner-desktop.jpg",
+   "mobileBanner": "/brands/flo/flo-hero-banner-mobile.webp",
    "imageHeight": 460,
    "images": [
     {
@@ -95,7 +95,7 @@
      "label": "Floor cleaner, detergent and softener"
     },
     {
-     "value": "6",
+     "value": "8",
      "label": "Product categories"
     },
     {
@@ -118,45 +118,58 @@
    "inMenu": "yes",
    "anchor": "categories",
    "menuLabel": "Categories",
-   "layout": "cards",
-   "title": "Six categories, one supplier",
+   "layout": "tiles",
+   "title": "Eight categories, one supplier",
    "subtitle": "A store or hotel can cover most of its cleaning and household aisle from a single range.",
+   "linkLabel": "See sizes →",
    "items": [
     {
-     "name": "Floor and surface",
-     "desc": "Gold floor cleaner and multi-purpose bleach, 3 L",
-     "image": "/brands/flo/fl_gold.webp",
-     "link": ""
+     "name": "Floor care",
+     "desc": "Floor cleaners in 3 L, 5 L and 20 L",
+     "image": "/brands/flo/tiles/Floor-care.webp",
+     "link": "#range"
     },
     {
      "name": "Laundry care",
-     "desc": "Detergent liquid and concentrated fabric softener, 3 L",
-     "image": "/brands/flo/fl_fresh.webp",
-     "link": ""
+     "desc": "Detergent and fabric softener, 3 L and 20 L",
+     "image": "/brands/flo/tiles/Laundry-care.webp",
+     "link": "#range"
     },
     {
      "name": "Kitchen care",
-     "desc": "Heavy duty degreaser and lemon cream cleaner",
-     "image": "/brands/flo/fl_degr.webp",
-     "link": ""
+     "desc": "Dishwash, oven degreaser, cream cleaner",
+     "image": "/brands/flo/tiles/Kitchen-care.webp",
+     "link": "#range"
     },
     {
-     "name": "Hand wash",
-     "desc": "Perfumed hand wash in four scents",
-     "image": "/brands/flo/fl_hand.webp",
-     "link": ""
+     "name": "Disinfectants",
+     "desc": "Antiseptic and antibac pine and lavender",
+     "image": "/brands/flo/tiles/Disinfectants.webp",
+     "link": "#range"
+    },
+    {
+     "name": "Hand wash and washroom",
+     "desc": "Hand wash, foam and toilet cleaner",
+     "image": "/brands/flo/tiles/Hand-wash-and-washroom.webp",
+     "link": "#range"
+    },
+    {
+     "name": "Multipurpose and carpet",
+     "desc": "Multipurpose cleaner and dry foam carpet shampoo",
+     "image": "/brands/flo/tiles/Multipurpose-and-carpet.webp",
+     "link": "#range"
     },
     {
      "name": "Dustbins and bags",
-     "desc": "Stainless steel pedal bins, 5 L to 20 L",
-     "image": "/brands/flo/fl_bin2.webp",
-     "link": ""
+     "desc": "Stainless steel pedal bins, garbage bags",
+     "image": "/brands/flo/tiles/Dustbins-and-bags.webp",
+     "link": "#range"
     },
     {
      "name": "Disposables",
-     "desc": "flopack plates, foil and cling film",
-     "image": "/brands/flo/fl_plates.webp",
-     "link": ""
+     "desc": "Foil, cling film and bagasse bowls",
+     "image": "/brands/flo/tiles/Disposables.webp",
+     "link": "#range"
     }
    ]
   },

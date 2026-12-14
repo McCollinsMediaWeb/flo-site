@@ -88,13 +88,19 @@ function Categories({ s }) {
           const inner = (
             <>
               {s.layout !== 'text' ? (c.image ? <img src={c.image} alt="" loading="lazy" /> : <span className="ph" aria-hidden="true">{(c.name || '').slice(0, 1)}</span>) : null}
-              <div><b>{c.name}</b>{c.desc ? <span>{c.desc}</span> : null}</div>
+              <div className="cat-b">
+                <b>{c.name}</b>
+                {c.desc ? <span>{c.desc}</span> : null}
+                {c.link && s.linkLabel ? <em>{s.linkLabel}</em> : null}
+              </div>
             </>
           );
-          return c.link ? (
-            <a className="cat" key={i} href={c.link} target="_blank" rel="noopener">{inner}</a>
-          ) : (
-            <div className="cat" key={i}>{inner}</div>
+          if (!c.link) return <div className="cat" key={i}>{inner}</div>;
+          const ext = /^https?:\/\//i.test(c.link);
+          return (
+            <a className="cat" key={i} href={c.link} target={ext ? '_blank' : undefined} rel={ext ? 'noopener' : undefined}>
+              {inner}
+            </a>
           );
         })}
       </div>
