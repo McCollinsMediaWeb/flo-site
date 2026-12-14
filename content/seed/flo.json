@@ -46,7 +46,7 @@
    "padding": "normal",
    "align": "left",
    "inMenu": "no",
-   "layout": "text-left",
+   "layout": "banner",
    "tagline": "Trusted clean, every day",
    "title": "Cleaning, laundry and kitchen care for the whole home",
    "arabic": "نظافة موثوقة كل يوم",
@@ -54,6 +54,8 @@
    "primaryLabel": "Request trade pricing",
    "secondaryLabel": "Shop on Amazon",
    "secondaryLink": "https://www.amazon.ae/stores/page/9C28D6CA-2D92-4225-9231-C7D66E380DAF",
+   "desktopBanner": "/brands/flo/hero-desk-banner-2.webp",
+   "mobileBanner": "/brands/flo/hero-mobile-banner.webp",
    "imageHeight": 460,
    "images": [
     {

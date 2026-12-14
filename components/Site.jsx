@@ -19,22 +19,40 @@ function Head({ s }) {
 }
 
 function Hero({ s, site, enquiryId }) {
+  const copy = (
+    <div className="ht">
+      {s.tagline ? <p className="tag">{s.tagline}</p> : null}
+      <h1>{s.title}</h1>
+      {s.arabic ? <p className="ar" lang="ar" dir="rtl">{s.arabic}</p> : null}
+      {s.lede ? <p className="sub lede">{s.lede}</p> : null}
+      <div className="btns">
+        {s.primaryLabel ? <a className="btn btn-a" href={`#${enquiryId}`}>{s.primaryLabel}</a> : null}
+        {s.secondaryLabel ? (
+          <a className="btn btn-o" href={s.secondaryLink || site.amazonStore || '#'} target="_blank" rel="noopener">{s.secondaryLabel}</a>
+        ) : null}
+      </div>
+    </div>
+  );
+  if (s.layout === 'banner') {
+    const desk = s.desktopBanner || s.mobileBanner;
+    const mob = s.mobileBanner || s.desktopBanner;
+    return (
+      <div className="hero-banner">
+        {(desk || mob) ? (
+          <picture className="hero-media">
+            {mob ? <source media="(max-width: 899px)" srcSet={mob} /> : null}
+            <img src={desk} alt="" />
+          </picture>
+        ) : null}
+        <div className="wrap hero-inner">{copy}</div>
+      </div>
+    );
+  }
   const imgs = (s.images || []).filter((i) => i && i.src);
   const showImgs = s.layout !== 'text-only' && imgs.length > 0;
   return (
     <div className={`wrap hero hero-${s.layout || 'text-left'}`}>
-      <div className="ht">
-        {s.tagline ? <p className="tag">{s.tagline}</p> : null}
-        <h1>{s.title}</h1>
-        {s.arabic ? <p className="ar" lang="ar" dir="rtl">{s.arabic}</p> : null}
-        {s.lede ? <p className="sub lede">{s.lede}</p> : null}
-        <div className="btns">
-          {s.primaryLabel ? <a className="btn btn-a" href={`#${enquiryId}`}>{s.primaryLabel}</a> : null}
-          {s.secondaryLabel ? (
-            <a className="btn btn-o" href={s.secondaryLink || site.amazonStore || '#'} target="_blank" rel="noopener">{s.secondaryLabel}</a>
-          ) : null}
-        </div>
-      </div>
+      {copy}
       {showImgs ? (
         <div className="shelf" style={{ height: `clamp(240px, 36vw, ${Number(s.imageHeight) || 440}px)` }}>
           {imgs.map((im, i) => (
@@ -227,7 +245,7 @@ export default function Site({ site, preview = false }) {
           const C = RENDER[s.type];
           if (!C) return null;
           return (
-            <section key={s.id} id={s.anchor || s.id} className={`band t-${s.type} bg-${s.background || 'white'} pad-${s.padding || 'normal'}`}>
+            <section key={s.id} id={s.anchor || s.id} className={`band t-${s.type} bg-${s.background || 'white'} pad-${s.padding || 'normal'}${s.type === 'hero' && s.layout === 'banner' ? ' band-banner' : ''}`}>
               <C s={s} site={site} enquiryId={enquiryId} />
             </section>
           );
