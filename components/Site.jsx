@@ -197,18 +197,22 @@ function Cta({ s, site }) {
 }
 
 function Enquiry({ s, site }) {
+  const c = site.contact || {};
+  const hasContact = Boolean(c.whatsappDisplay || c.email || c.deliveryNote);
   return (
     <div className={`wrap enq enq-${s.layout || 'split'}`}>
       <div>
         <h2>{s.title}</h2>
         {s.subtitle ? <p className="sub">{s.subtitle}</p> : null}
-        <div className="contact">
-          {site.contact?.whatsappDisplay ? <div><b>WhatsApp</b><span>{site.contact.whatsappDisplay}</span></div> : null}
-          {site.contact?.email ? <div><b>Email</b><span>{site.contact.email}</span></div> : null}
-          {site.contact?.deliveryNote ? <div><b>Delivery</b><span>{site.contact.deliveryNote}</span></div> : null}
-        </div>
+        {hasContact ? (
+          <div className="contact">
+            {c.whatsappDisplay ? <div><b>WhatsApp</b><span>{c.whatsappDisplay}</span></div> : null}
+            {c.email ? <div><b>Email</b><span>{c.email}</span></div> : null}
+            {c.deliveryNote ? <div><b>Delivery</b><span>{c.deliveryNote}</span></div> : null}
+          </div>
+        ) : null}
       </div>
-      <EnquiryForm brand={site.brand} brandName={site.name} whatsapp={site.contact?.whatsapp} section={s} />
+      <EnquiryForm brand={site.brand} brandName={site.name} whatsapp={c.whatsapp} section={s} />
     </div>
   );
 }
@@ -262,7 +266,6 @@ export default function Site({ site, preview = false }) {
           {site.logo ? <img src={site.logo} alt={site.name} style={{ height: `${Math.max(20, (site.logoHeight || 36) - 6)}px` }} /> : <b>{site.name}</b>}
           {site.footer?.text ? <span>{site.footer.text}</span> : null}
           {yes(site.footer?.showAmazon) && site.amazonStore ? <a href={site.amazonStore} target="_blank" rel="noopener">Amazon.ae store</a> : null}
-          {site.contact?.whatsappDisplay ? <span>WhatsApp {site.contact.whatsappDisplay}</span> : null}
         </div>
       </footer>
       {!preview ? <Parallax /> : null}
