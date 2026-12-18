@@ -1,6 +1,6 @@
 {
     "brand": "flo",
-    "seedVersion": 3,
+    "seedVersion": 4,
     "name": "flo",
     "logo": "/brands/flo/lg_flo.webp",
     "logoHeight": 40,
@@ -30,12 +30,12 @@
         "amazonLabel": "Amazon store"
     },
     "footer": {
-        "text": "flo. Home care, laundry and kitchen products, UAE.",
+        "text": "flo. Home care, laundry and kitchen products.",
         "showAmazon": "yes"
     },
     "seo": {
         "title": "flo | Trusted clean, every day",
-        "description": "Floor cleaners, laundry liquids, fabric softeners, hand wash, degreasers, pedal bins and disposables under one brand. Supplied to supermarkets, hotels and offices across the UAE.",
+        "description": "Floor cleaners, laundry liquids, fabric softeners, hand wash, degreasers, pedal bins and disposables under one brand. Supplied to supermarkets, hotels and offices.",
         "shareImage": ""
     },
     "sections": [
@@ -50,13 +50,13 @@
             "layout": "banner",
             "tagline": "Trusted clean, every day",
             "title": "Cleaning, laundry and kitchen care for the whole home",
-            "arabic": "نظافة موثوقة كل يوم",
-            "lede": "Floor cleaners, laundry liquids, fabric softeners, hand wash, degreasers, pedal bins and disposables under one brand. Supplied to supermarkets, hotels and offices across the UAE.",
+            "arabic": "",
+            "lede": "Everyday essentials under one brand. Supplied to supermarkets, hotels and offices.",
             "primaryLabel": "Request trade pricing",
             "secondaryLabel": "Shop on Amazon",
             "secondaryLink": "https://www.amazon.ae/stores/page/9C28D6CA-2D92-4225-9231-C7D66E380DAF",
-            "desktopBanner": "/brands/flo/flo-hero-desktop.webp",
-            "mobileBanner": "/brands/flo/flo-hero-mobile.webp",
+            "desktopBanner": "/brands/flo/hero-full-desktop.jpg",
+            "mobileBanner": "/brands/flo/hero-full-mobile.webp",
             "imageHeight": 460,
             "images": [
                 {
@@ -102,10 +102,51 @@
                 {
                     "value": "5 to 20 L",
                     "label": "Stainless steel pedal bins"
+                }
+            ]
+        },
+        {
+            "id": "featured",
+            "type": "featured",
+            "visible": true,
+            "background": "white",
+            "padding": "normal",
+            "align": "left",
+            "inMenu": "no",
+            "layout": "carousel",
+            "ariaLabel": "Featured flo products",
+            "slides": [
+                {
+                    "desktopImage": "/brands/flo/featured/slide-1-desktop.webp",
+                    "mobileImage": "/brands/flo/featured/slide-1-mobile.webp",
+                    "title": "Leave hotel floors shining with flo floor cleaner",
+                    "subtitle": "Citrus, lemon and lavender fresh, in 3 L, 5 L and 20 L.",
+                    "buttonLink": "#enquiry",
+                    "buttonLabel": "Get pricing"
                 },
                 {
-                    "value": "English and Arabic",
-                    "label": "On every label"
+                    "desktopImage": "/brands/flo/featured/slide-2-desktop.webp",
+                    "mobileImage": "/brands/flo/featured/slide-2-mobile.webp",
+                    "title": "Wash and soften linen with flo laundry care",
+                    "subtitle": "Laundry detergent and fabric softener, in 3 L and 20 L.",
+                    "buttonLink": "#enquiry",
+                    "buttonLabel": "Get pricing"
+                },
+                {
+                    "desktopImage": "/brands/flo/featured/slide-3-desktop.webp",
+                    "mobileImage": "/brands/flo/featured/slide-3-mobile.webp",
+                    "title": "Cut through kitchen grease with flo degreaser",
+                    "subtitle": "Degreaser 1 L spray, with lemon cream cleaner 500 ml.",
+                    "buttonLink": "#enquiry",
+                    "buttonLabel": "Get pricing"
+                },
+                {
+                    "desktopImage": "/brands/flo/featured/slide-4-desktop.webp",
+                    "mobileImage": "/brands/flo/featured/slide-4-mobile.webp",
+                    "title": "Keep little hands clean with flo hand wash",
+                    "subtitle": "500 ml pump bottles and 5 L refills.",
+                    "buttonLink": "#enquiry",
+                    "buttonLabel": "Get pricing"
                 }
             ]
         },
@@ -120,57 +161,65 @@
             "anchor": "categories",
             "menuLabel": "Categories",
             "layout": "tiles",
-            "title": "Eight categories, one supplier",
-            "subtitle": "A store or hotel can cover most of its cleaning and household aisle from a single range.",
-            "linkLabel": "See sizes →",
+            "title": "Shop by category",
+            "subtitle": "Floor, laundry, kitchen and washroom care, with bins and disposables to match.",
+            "linkLabel": "View products →",
             "items": [
                 {
                     "name": "Floor care",
                     "desc": "Floor cleaners in 3 L, 5 L and 20 L",
                     "image": "/brands/flo/tiles/Floor-care.webp",
-                    "link": "#range"
+                    "link": "#range",
+                    "filter": "Floor care"
                 },
                 {
                     "name": "Laundry care",
                     "desc": "Detergent and fabric softener, 3 L and 20 L",
                     "image": "/brands/flo/tiles/Laundry-care.webp",
-                    "link": "#range"
+                    "link": "#range",
+                    "filter": "Laundry care"
                 },
                 {
                     "name": "Kitchen care",
                     "desc": "Dishwash, oven degreaser, cream cleaner",
                     "image": "/brands/flo/tiles/Kitchen-care.webp",
-                    "link": "#range"
+                    "link": "#range",
+                    "filter": "Kitchen care"
                 },
                 {
                     "name": "Disinfectants",
                     "desc": "Antiseptic and antibac pine and lavender",
                     "image": "/brands/flo/tiles/Disinfectants.webp",
-                    "link": "#range"
+                    "link": "#range",
+                    "filter": "all"
                 },
                 {
                     "name": "Hand wash and washroom",
                     "desc": "Hand wash, foam and toilet cleaner",
                     "image": "/brands/flo/tiles/Hand-wash-and-washroom.webp",
-                    "link": "#range"
+                    "link": "#range",
+                    "filter": "Hand wash"
                 },
                 {
                     "name": "Multipurpose and carpet",
                     "desc": "Multipurpose cleaner and dry foam carpet shampoo",
                     "image": "/brands/flo/tiles/Multipurpose-and-carpet.webp",
-                    "link": "#range"
+                    "link": "#range",
+                    "filter": "Floor care"
                 },
                 {
                     "name": "Dustbins and bags",
                     "desc": "Stainless steel pedal bins, garbage bags",
                     "image": "/brands/flo/tiles/Dustbins-and-bags.webp",
-                    "link": "#range"
+                    "link": "#range",
+                    "filter": "Bins and bags"
                 },
                 {
                     "name": "Disposables",
                     "desc": "Foil, cling film and bagasse bowls",
                     "image": "/brands/flo/tiles/Disposables.webp",
-                    "link": "#range"
+                    "link": "#range",
+                    "filter": "Disposables"
                 }
             ]
         },
@@ -185,90 +234,1514 @@
             "anchor": "range",
             "menuLabel": "Range",
             "layout": "4",
-            "title": "The range",
-            "subtitle": "A selection of the core lines. Large-format liquids come in 3 litre bottles.",
+            "title": "The full flo range",
+            "subtitle": "Every flo product, from 3 L liquids and hand wash to pedal bins, foil, cling film and bagasse tableware.",
             "linkLabel": "View on Amazon",
             "cardStyle": "plain",
             "items": [
                 {
                     "name": "Gold floor cleaner, lemon",
                     "size": "3 L",
+                    "alt": "flo gold floor cleaner, lemon, 3 L",
                     "code": "",
+                    "sizeGroup": "3",
+                    "category": "Floor care",
                     "image": "/brands/flo/fl_gold.webp",
+                    "link": "https://www.amazon.ae/stores/page/6C60E5B0-8A68-4AA1-8390-ABA5486A293C"
+                },
+                {
+                    "name": "Laundry detergent, lavender",
+                    "size": "3 L",
+                    "alt": "flo laundry detergent, lavender, 3 L",
+                    "code": "",
+                    "sizeGroup": "3",
+                    "category": "Laundry care",
+                    "image": "/brands/flo/range/002-laundry-detergent-lavender-3-l.webp",
+                    "link": "https://www.amazon.ae/stores/page/72CF43A5-11E4-4638-A940-3807CFC2D9CB"
+                },
+                {
+                    "name": "Fabric softener, Royal Rose",
+                    "size": "3 L",
+                    "alt": "flo fabric softener, royal rose, 3 L",
+                    "code": "",
+                    "sizeGroup": "3",
+                    "category": "Laundry care",
+                    "image": "/brands/flo/range/003-fabric-softener-royal-rose-3-l.webp",
+                    "link": "https://www.amazon.ae/stores/page/72CF43A5-11E4-4638-A940-3807CFC2D9CB"
+                },
+                {
+                    "name": "Concentrated dishwash, Citrus Crest",
+                    "size": "1 L",
+                    "alt": "flo concentrated dishwash, citrus crest, 1 L",
+                    "code": "",
+                    "sizeGroup": "1",
+                    "category": "Kitchen care",
+                    "image": "/brands/flo/range/004-concentrated-dishwash-citrus-crest-1-l.webp",
+                    "link": "https://www.amazon.ae/stores/page/A3807571-1946-4C33-8D26-F785C811CD62"
+                },
+                {
+                    "name": "Degreaser and cleaner",
+                    "size": "1 L",
+                    "alt": "flo degreaser and cleaner, 1 L",
+                    "code": "",
+                    "sizeGroup": "1",
+                    "category": "Kitchen care",
+                    "image": "/brands/flo/range/005-degreaser-and-cleaner-1-l.webp",
+                    "link": "https://www.amazon.ae/stores/page/A3807571-1946-4C33-8D26-F785C811CD62"
+                },
+                {
+                    "name": "Cream cleaner, lemon",
+                    "size": "500 ml",
+                    "alt": "flo cream cleaner, lemon, 500 ml",
+                    "code": "",
+                    "sizeGroup": "1",
+                    "category": "Kitchen care",
+                    "image": "/brands/flo/range/006-cream-cleaner-lemon-500-ml.webp",
+                    "link": "https://www.amazon.ae/stores/page/A3807571-1946-4C33-8D26-F785C811CD62"
+                },
+                {
+                    "name": "Hand wash, velvet rose",
+                    "size": "500 ml",
+                    "alt": "flo hand wash, velvet rose, 500 ml",
+                    "code": "",
+                    "sizeGroup": "1",
+                    "category": "Hand wash",
+                    "image": "/brands/flo/range/007-hand-wash-velvet-rose-500-ml.webp",
+                    "link": "https://www.amazon.ae/stores/page/E79BACFA-254C-475A-865F-47CEEF74DD9D"
+                },
+                {
+                    "name": "Hand wash",
+                    "size": "5 L",
+                    "alt": "flo hand wash, 5 L",
+                    "code": "",
+                    "sizeGroup": "5",
+                    "category": "Hand wash",
+                    "image": "/brands/flo/range/008-hand-wash-5-l.webp",
+                    "link": "https://www.amazon.ae/stores/page/E79BACFA-254C-475A-865F-47CEEF74DD9D"
+                },
+                {
+                    "name": "Luxe pedal bin",
+                    "size": "12 L, matt steel",
+                    "alt": "flo luxe pedal bin, 12 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/009-luxe-pedal-bin-12-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Light duty garbage bags, black M",
+                    "size": "20 bags per roll, 80 x 110 cm",
+                    "alt": "flo light duty garbage bags, black m, 20 bags per roll, 80 x 110 cm",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/010-light-duty-garbage-bags-black-m-20-bags-per-roll-80-x-110-cm.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Aluminium foil, 30 cm",
+                    "size": "20 micron, 1 kg",
+                    "alt": "flo aluminium foil, 30 cm, 20 micron, 1 kg",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/011-aluminium-foil-30-cm-20-micron-1-kg.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Bagasse bowl, Eco Smile",
+                    "size": "12 oz, pack of 25",
+                    "alt": "flo bagasse bowl, eco smile, 12 oz, pack of 25",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/012-bagasse-bowl-eco-smile-12-oz-pack-of-25.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Floor cleaner, citrus fresh",
+                    "size": "3 L",
+                    "alt": "flo floor cleaner, citrus fresh, 3 L",
+                    "code": "",
+                    "sizeGroup": "3",
+                    "category": "Floor care",
+                    "image": "/brands/flo/range/013-floor-cleaner-citrus-fresh-3-l.webp",
+                    "link": "https://www.amazon.ae/stores/page/6C60E5B0-8A68-4AA1-8390-ABA5486A293C"
+                },
+                {
+                    "name": "Floor cleaner, lavender fresh",
+                    "size": "3 L",
+                    "alt": "flo floor cleaner, lavender fresh, 3 L",
+                    "code": "",
+                    "sizeGroup": "3",
+                    "category": "Floor care",
+                    "image": "/brands/flo/range/014-floor-cleaner-lavender-fresh-3-l.webp",
+                    "link": "https://www.amazon.ae/stores/page/6C60E5B0-8A68-4AA1-8390-ABA5486A293C"
+                },
+                {
+                    "name": "Concentrated fabric softener, Royal Blue",
+                    "size": "3 L",
+                    "alt": "flo concentrated fabric softener, royal blue, 3 L",
+                    "code": "",
+                    "sizeGroup": "3",
+                    "category": "Laundry care",
+                    "image": "/brands/flo/range/015-concentrated-fabric-softener-royal-blue-3-l.webp",
+                    "link": "https://www.amazon.ae/stores/page/72CF43A5-11E4-4638-A940-3807CFC2D9CB"
+                },
+                {
+                    "name": "Concentrated fabric softener, Royal White",
+                    "size": "3 L",
+                    "alt": "flo concentrated fabric softener, royal white, 3 L",
+                    "code": "",
+                    "sizeGroup": "3",
+                    "category": "Laundry care",
+                    "image": "/brands/flo/range/016-concentrated-fabric-softener-royal-white-3-l.webp",
+                    "link": "https://www.amazon.ae/stores/page/72CF43A5-11E4-4638-A940-3807CFC2D9CB"
+                },
+                {
+                    "name": "Hand wash",
+                    "size": "500 ml, 1 + 1 assorted",
+                    "alt": "flo hand wash, 500 ml, 1 + 1 assorted",
+                    "code": "",
+                    "sizeGroup": "1",
+                    "category": "Hand wash",
+                    "image": "/brands/flo/range/017-hand-wash-500-ml-1-1-assorted.webp",
+                    "link": "https://www.amazon.ae/stores/page/E79BACFA-254C-475A-865F-47CEEF74DD9D"
+                },
+                {
+                    "name": "Arena pedal bin",
+                    "size": "10 L, milk white, stainless steel",
+                    "alt": "flo arena pedal bin, 10 L, milk white, stainless steel",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/018-arena-pedal-bin-10-l-milk-white-stainless-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Clarke pedal bin",
+                    "size": "12 L, matt steel",
+                    "alt": "flo clarke pedal bin, 12 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/019-clarke-pedal-bin-12-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Aluminium foil, 30 cm",
+                    "size": "20 micron, 1.5 kg",
+                    "alt": "flo aluminium foil, 30 cm, 20 micron, 1.5 kg",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/020-aluminium-foil-30-cm-20-micron-1-5-kg.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Floor cleaner, lemon fresh",
+                    "size": "3 L",
+                    "alt": "flo floor cleaner, lemon fresh, 3 L",
+                    "code": "",
+                    "sizeGroup": "3",
+                    "category": "Floor care",
+                    "image": "/brands/flo/range/021-floor-cleaner-lemon-fresh-3-l.webp",
                     "link": "https://www.amazon.ae/stores/page/6C60E5B0-8A68-4AA1-8390-ABA5486A293C"
                 },
                 {
                     "name": "Multi-purpose bleach cleaner",
                     "size": "3 L",
+                    "alt": "flo multi-purpose bleach cleaner, 3 L",
                     "code": "",
+                    "sizeGroup": "3",
+                    "category": "Floor care",
                     "image": "/brands/flo/fl_bleach.webp",
+                    "link": "https://www.amazon.ae/stores/page/6C60E5B0-8A68-4AA1-8390-ABA5486A293C"
+                },
+                {
+                    "name": "Floor cleaner, citrus fresh",
+                    "size": "3 L, pack of 4",
+                    "alt": "flo floor cleaner, citrus fresh, 3 L, pack of 4",
+                    "code": "",
+                    "sizeGroup": "3",
+                    "category": "Floor care",
+                    "image": "/brands/flo/range/023-floor-cleaner-citrus-fresh-3-l-pack-of-4.webp",
+                    "link": "https://www.amazon.ae/stores/page/6C60E5B0-8A68-4AA1-8390-ABA5486A293C"
+                },
+                {
+                    "name": "Floor cleaner, lavender fresh",
+                    "size": "3 L, pack of 4",
+                    "alt": "flo floor cleaner, lavender fresh, 3 L, pack of 4",
+                    "code": "",
+                    "sizeGroup": "3",
+                    "category": "Floor care",
+                    "image": "/brands/flo/range/024-floor-cleaner-lavender-fresh-3-l-pack-of-4.webp",
+                    "link": "https://www.amazon.ae/stores/page/6C60E5B0-8A68-4AA1-8390-ABA5486A293C"
+                },
+                {
+                    "name": "Floor cleaner, lemon fresh",
+                    "size": "3 L, pack of 4",
+                    "alt": "flo floor cleaner, lemon fresh, 3 L, pack of 4",
+                    "code": "",
+                    "sizeGroup": "3",
+                    "category": "Floor care",
+                    "image": "/brands/flo/range/025-floor-cleaner-lemon-fresh-3-l-pack-of-4.webp",
                     "link": "https://www.amazon.ae/stores/page/6C60E5B0-8A68-4AA1-8390-ABA5486A293C"
                 },
                 {
                     "name": "Laundry detergent liquid, fresh clean",
                     "size": "3 L",
+                    "alt": "flo laundry detergent liquid, fresh clean, 3 L",
                     "code": "",
+                    "sizeGroup": "3",
+                    "category": "Laundry care",
                     "image": "/brands/flo/fl_fresh.webp",
                     "link": "https://www.amazon.ae/stores/page/72CF43A5-11E4-4638-A940-3807CFC2D9CB"
                 },
                 {
-                    "name": "Laundry detergent liquid, lavender",
+                    "name": "Laundry detergent, blue",
                     "size": "3 L",
+                    "alt": "flo laundry detergent, blue, 3 L",
                     "code": "",
-                    "image": "/brands/flo/fl_lav.webp",
+                    "sizeGroup": "3",
+                    "category": "Laundry care",
+                    "image": "/brands/flo/range/027-laundry-detergent-blue-3-l.webp",
                     "link": "https://www.amazon.ae/stores/page/72CF43A5-11E4-4638-A940-3807CFC2D9CB"
                 },
                 {
-                    "name": "Concentrated fabric softener",
+                    "name": "Laundry detergent, green",
                     "size": "3 L",
+                    "alt": "flo laundry detergent, green, 3 L",
                     "code": "",
-                    "image": "/brands/flo/fl_soft.webp",
+                    "sizeGroup": "3",
+                    "category": "Laundry care",
+                    "image": "/brands/flo/range/028-laundry-detergent-green-3-l.webp",
                     "link": "https://www.amazon.ae/stores/page/72CF43A5-11E4-4638-A940-3807CFC2D9CB"
                 },
                 {
-                    "name": "Heavy duty kitchen degreaser",
-                    "size": "1 L spray",
+                    "name": "Concentrated fabric softener, pink",
+                    "size": "3 L, twin pack",
+                    "alt": "flo concentrated fabric softener, pink, 3 L, twin pack",
                     "code": "",
-                    "image": "/brands/flo/fl_degr.webp",
+                    "sizeGroup": "3",
+                    "category": "Laundry care",
+                    "image": "/brands/flo/range/029-concentrated-fabric-softener-pink-3-l-twin-pack.webp",
+                    "link": "https://www.amazon.ae/stores/page/72CF43A5-11E4-4638-A940-3807CFC2D9CB"
+                },
+                {
+                    "name": "Fabric softener, blue",
+                    "size": "3 L, pack of 4",
+                    "alt": "flo fabric softener, blue, 3 L, pack of 4",
+                    "code": "",
+                    "sizeGroup": "3",
+                    "category": "Laundry care",
+                    "image": "/brands/flo/range/030-fabric-softener-blue-3-l-pack-of-4.webp",
+                    "link": "https://www.amazon.ae/stores/page/72CF43A5-11E4-4638-A940-3807CFC2D9CB"
+                },
+                {
+                    "name": "Fabric softener, pink",
+                    "size": "3 L, pack of 4",
+                    "alt": "flo fabric softener, pink, 3 L, pack of 4",
+                    "code": "",
+                    "sizeGroup": "3",
+                    "category": "Laundry care",
+                    "image": "/brands/flo/range/031-fabric-softener-pink-3-l-pack-of-4.webp",
+                    "link": "https://www.amazon.ae/stores/page/72CF43A5-11E4-4638-A940-3807CFC2D9CB"
+                },
+                {
+                    "name": "Fabric softener, white",
+                    "size": "3 L, pack of 4",
+                    "alt": "flo fabric softener, white, 3 L, pack of 4",
+                    "code": "",
+                    "sizeGroup": "3",
+                    "category": "Laundry care",
+                    "image": "/brands/flo/range/032-fabric-softener-white-3-l-pack-of-4.webp",
+                    "link": "https://www.amazon.ae/stores/page/72CF43A5-11E4-4638-A940-3807CFC2D9CB"
+                },
+                {
+                    "name": "Laundry detergent green + fabric softener Royal Rose",
+                    "size": "Bundle: 3 L + 3 L",
+                    "alt": "flo laundry detergent green + fabric softener royal rose, Bundle: 3 L + 3 L",
+                    "code": "",
+                    "sizeGroup": "3",
+                    "category": "Laundry care",
+                    "image": "/brands/flo/range/033-laundry-detergent-green-fabric-softener-royal-rose-bundle-3-.webp",
+                    "link": "https://www.amazon.ae/stores/page/72CF43A5-11E4-4638-A940-3807CFC2D9CB"
+                },
+                {
+                    "name": "Laundry detergent, blue",
+                    "size": "3 L, pack of 4",
+                    "alt": "flo laundry detergent, blue, 3 L, pack of 4",
+                    "code": "",
+                    "sizeGroup": "3",
+                    "category": "Laundry care",
+                    "image": "/brands/flo/range/034-laundry-detergent-blue-3-l-pack-of-4.webp",
+                    "link": "https://www.amazon.ae/stores/page/72CF43A5-11E4-4638-A940-3807CFC2D9CB"
+                },
+                {
+                    "name": "Laundry detergent, green",
+                    "size": "3 L, pack of 4",
+                    "alt": "flo laundry detergent, green, 3 L, pack of 4",
+                    "code": "",
+                    "sizeGroup": "3",
+                    "category": "Laundry care",
+                    "image": "/brands/flo/range/035-laundry-detergent-green-3-l-pack-of-4.webp",
+                    "link": "https://www.amazon.ae/stores/page/72CF43A5-11E4-4638-A940-3807CFC2D9CB"
+                },
+                {
+                    "name": "Laundry detergent, lavender",
+                    "size": "3 L, pack of 4",
+                    "alt": "flo laundry detergent, lavender, 3 L, pack of 4",
+                    "code": "",
+                    "sizeGroup": "3",
+                    "category": "Laundry care",
+                    "image": "/brands/flo/range/036-laundry-detergent-lavender-3-l-pack-of-4.webp",
+                    "link": "https://www.amazon.ae/stores/page/72CF43A5-11E4-4638-A940-3807CFC2D9CB"
+                },
+                {
+                    "name": "Concentrated dishwash, Citrus Crest",
+                    "size": "1 L, pack of 12",
+                    "alt": "flo concentrated dishwash, citrus crest, 1 L, pack of 12",
+                    "code": "",
+                    "sizeGroup": "1",
+                    "category": "Kitchen care",
+                    "image": "/brands/flo/range/037-concentrated-dishwash-citrus-crest-1-l-pack-of-12.webp",
                     "link": "https://www.amazon.ae/stores/page/A3807571-1946-4C33-8D26-F785C811CD62"
                 },
                 {
-                    "name": "Multipurpose cream cleaner, lemon",
-                    "size": "Squeeze bottle",
+                    "name": "Concentrated dishwash, Citrus Crest",
+                    "size": "1 L, pack of 2",
+                    "alt": "flo concentrated dishwash, citrus crest, 1 L, pack of 2",
                     "code": "",
-                    "image": "/brands/flo/fl_cream.webp",
+                    "sizeGroup": "1",
+                    "category": "Kitchen care",
+                    "image": "/brands/flo/range/038-concentrated-dishwash-citrus-crest-1-l-pack-of-2.webp",
                     "link": "https://www.amazon.ae/stores/page/A3807571-1946-4C33-8D26-F785C811CD62"
                 },
                 {
-                    "name": "Perfumed hand wash",
-                    "size": "Pump bottle",
+                    "name": "Concentrated dishwash, Citrus Crest",
+                    "size": "1 L, pack of 6",
+                    "alt": "flo concentrated dishwash, citrus crest, 1 L, pack of 6",
                     "code": "",
-                    "image": "/brands/flo/fl_hand.webp",
+                    "sizeGroup": "1",
+                    "category": "Kitchen care",
+                    "image": "/brands/flo/range/039-concentrated-dishwash-citrus-crest-1-l-pack-of-6.webp",
+                    "link": "https://www.amazon.ae/stores/page/A3807571-1946-4C33-8D26-F785C811CD62"
+                },
+                {
+                    "name": "Cream cleaner, lemon",
+                    "size": "500 ml, twin pack",
+                    "alt": "flo cream cleaner, lemon, 500 ml, twin pack",
+                    "code": "",
+                    "sizeGroup": "1",
+                    "category": "Kitchen care",
+                    "image": "/brands/flo/range/040-cream-cleaner-lemon-500-ml-twin-pack.webp",
+                    "link": "https://www.amazon.ae/stores/page/A3807571-1946-4C33-8D26-F785C811CD62"
+                },
+                {
+                    "name": "Degreaser and cleaner, lemon",
+                    "size": "1 L, pack of 12",
+                    "alt": "flo degreaser and cleaner, lemon, 1 L, pack of 12",
+                    "code": "",
+                    "sizeGroup": "1",
+                    "category": "Kitchen care",
+                    "image": "/brands/flo/range/041-degreaser-and-cleaner-lemon-1-l-pack-of-12.webp",
+                    "link": "https://www.amazon.ae/stores/page/A3807571-1946-4C33-8D26-F785C811CD62"
+                },
+                {
+                    "name": "Dishwash Citrus Crest + cream cleaner, lemon",
+                    "size": "Bundle: 1 L + 500 ml",
+                    "alt": "flo dishwash citrus crest + cream cleaner, lemon, Bundle: 1 L + 500 ml",
+                    "code": "",
+                    "sizeGroup": "1",
+                    "category": "Kitchen care",
+                    "image": "/brands/flo/range/042-dishwash-citrus-crest-cream-cleaner-lemon-bundle-1-l-500-ml.webp",
+                    "link": "https://www.amazon.ae/stores/page/A3807571-1946-4C33-8D26-F785C811CD62"
+                },
+                {
+                    "name": "Hand wash, divine essence",
+                    "size": "500 ml",
+                    "alt": "flo hand wash, divine essence, 500 ml",
+                    "code": "",
+                    "sizeGroup": "1",
+                    "category": "Hand wash",
+                    "image": "/brands/flo/range/043-hand-wash-divine-essence-500-ml.webp",
                     "link": "https://www.amazon.ae/stores/page/E79BACFA-254C-475A-865F-47CEEF74DD9D"
                 },
                 {
-                    "name": "Della pedal bin",
-                    "size": "5 L, white",
+                    "name": "Hand wash, orange blossom",
+                    "size": "500 ml",
+                    "alt": "flo hand wash, orange blossom, 500 ml",
                     "code": "",
-                    "image": "/brands/flo/fl_bin1.webp",
+                    "sizeGroup": "1",
+                    "category": "Hand wash",
+                    "image": "/brands/flo/range/044-hand-wash-orange-blossom-500-ml.webp",
+                    "link": "https://www.amazon.ae/stores/page/E79BACFA-254C-475A-865F-47CEEF74DD9D"
+                },
+                {
+                    "name": "Hand wash, divine essence",
+                    "size": "500 ml, pack of 12",
+                    "alt": "flo hand wash, divine essence, 500 ml, pack of 12",
+                    "code": "",
+                    "sizeGroup": "1",
+                    "category": "Hand wash",
+                    "image": "/brands/flo/range/045-hand-wash-divine-essence-500-ml-pack-of-12.webp",
+                    "link": "https://www.amazon.ae/stores/page/E79BACFA-254C-475A-865F-47CEEF74DD9D"
+                },
+                {
+                    "name": "Hand wash, orange blossom",
+                    "size": "500 ml, pack of 12",
+                    "alt": "flo hand wash, orange blossom, 500 ml, pack of 12",
+                    "code": "",
+                    "sizeGroup": "1",
+                    "category": "Hand wash",
+                    "image": "/brands/flo/range/046-hand-wash-orange-blossom-500-ml-pack-of-12.webp",
+                    "link": "https://www.amazon.ae/stores/page/E79BACFA-254C-475A-865F-47CEEF74DD9D"
+                },
+                {
+                    "name": "Hand wash, velvet rose",
+                    "size": "500 ml, pack of 12",
+                    "alt": "flo hand wash, velvet rose, 500 ml, pack of 12",
+                    "code": "",
+                    "sizeGroup": "1",
+                    "category": "Hand wash",
+                    "image": "/brands/flo/range/047-hand-wash-velvet-rose-500-ml-pack-of-12.webp",
+                    "link": "https://www.amazon.ae/stores/page/E79BACFA-254C-475A-865F-47CEEF74DD9D"
+                },
+                {
+                    "name": "Arena pedal bin",
+                    "size": "10 L, titanium grey, stainless steel",
+                    "alt": "flo arena pedal bin, 10 L, titanium grey, stainless steel",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/048-arena-pedal-bin-10-l-titanium-grey-stainless-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Arena pedal bin",
+                    "size": "15 L, milk white, stainless steel",
+                    "alt": "flo arena pedal bin, 15 L, milk white, stainless steel",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/049-arena-pedal-bin-15-l-milk-white-stainless-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Arena pedal bin",
+                    "size": "15 L, titanium grey, stainless steel",
+                    "alt": "flo arena pedal bin, 15 L, titanium grey, stainless steel",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/050-arena-pedal-bin-15-l-titanium-grey-stainless-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Clarke pedal bin",
+                    "size": "20 L, matt steel",
+                    "alt": "flo clarke pedal bin, 20 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-l",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/051-clarke-pedal-bin-20-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Clarke pedal bin",
+                    "size": "5 L, matt steel",
+                    "alt": "flo clarke pedal bin, 5 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-s",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/052-clarke-pedal-bin-5-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Della pedal bin",
+                    "size": "12 L, white, stainless steel",
+                    "alt": "flo della pedal bin, 12 L, white, stainless steel",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/053-della-pedal-bin-12-l-white-stainless-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Della pedal bin",
+                    "size": "5 L, matt steel",
+                    "alt": "flo della pedal bin, 5 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-s",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/054-della-pedal-bin-5-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Della pedal bin",
+                    "size": "5 L, white, stainless steel",
+                    "alt": "flo della pedal bin, 5 L, white, stainless steel",
+                    "code": "",
+                    "sizeGroup": "bin-s",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/055-della-pedal-bin-5-l-white-stainless-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Ergo pedal bin",
+                    "size": "12 L, matt steel",
+                    "alt": "flo ergo pedal bin, 12 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/056-ergo-pedal-bin-12-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Ergo pedal bin",
+                    "size": "12 L, titanium grey",
+                    "alt": "flo ergo pedal bin, 12 L, titanium grey",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/057-ergo-pedal-bin-12-l-titanium-grey.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Ergo pedal bin",
+                    "size": "20 L, matt steel",
+                    "alt": "flo ergo pedal bin, 20 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-l",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/058-ergo-pedal-bin-20-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Ergo pedal bin",
+                    "size": "20 L, titanium grey",
+                    "alt": "flo ergo pedal bin, 20 L, titanium grey",
+                    "code": "",
+                    "sizeGroup": "bin-l",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/059-ergo-pedal-bin-20-l-titanium-grey.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Ergo pedal bin",
+                    "size": "30 L, matt steel",
+                    "alt": "flo ergo pedal bin, 30 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-l",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/060-ergo-pedal-bin-30-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Ergo pedal bin",
+                    "size": "30 L, titanium grey",
+                    "alt": "flo ergo pedal bin, 30 L, titanium grey",
+                    "code": "",
+                    "sizeGroup": "bin-l",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/061-ergo-pedal-bin-30-l-titanium-grey.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Kieve pedal bin",
+                    "size": "12 L, matt steel",
+                    "alt": "flo kieve pedal bin, 12 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/062-kieve-pedal-bin-12-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Kieve pedal bin",
+                    "size": "18 L, matt steel",
+                    "alt": "flo kieve pedal bin, 18 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-l",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/063-kieve-pedal-bin-18-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Kieve pedal bin",
+                    "size": "30 L, matt steel",
+                    "alt": "flo kieve pedal bin, 30 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-l",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/064-kieve-pedal-bin-30-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Kimberly pedal bin",
+                    "size": "12 L, black, stainless steel",
+                    "alt": "flo kimberly pedal bin, 12 L, black, stainless steel",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/065-kimberly-pedal-bin-12-l-black-stainless-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Kimberly pedal bin",
+                    "size": "12 L, matt steel",
+                    "alt": "flo kimberly pedal bin, 12 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/066-kimberly-pedal-bin-12-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Kimberly pedal bin",
+                    "size": "20 L, black, stainless steel",
+                    "alt": "flo kimberly pedal bin, 20 L, black, stainless steel",
+                    "code": "",
+                    "sizeGroup": "bin-l",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/067-kimberly-pedal-bin-20-l-black-stainless-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Kimberly pedal bin",
+                    "size": "20 L, matt steel",
+                    "alt": "flo kimberly pedal bin, 20 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-l",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/068-kimberly-pedal-bin-20-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Kimberly pedal bin",
+                    "size": "30 L, matt steel",
+                    "alt": "flo kimberly pedal bin, 30 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-l",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/069-kimberly-pedal-bin-30-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Kimberly pedal bin",
+                    "size": "8 L, matt steel",
+                    "alt": "flo kimberly pedal bin, 8 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-s",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/070-kimberly-pedal-bin-8-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Krish pedal bin",
+                    "size": "12 L, champagne gold, stainless steel",
+                    "alt": "flo krish pedal bin, 12 L, champagne gold, stainless steel",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/071-krish-pedal-bin-12-l-champagne-gold-stainless-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Krish pedal bin",
+                    "size": "9 L, champagne gold, stainless steel",
+                    "alt": "flo krish pedal bin, 9 L, champagne gold, stainless steel",
+                    "code": "",
+                    "sizeGroup": "bin-s",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/072-krish-pedal-bin-9-l-champagne-gold-stainless-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Krish pedal bin",
+                    "size": "9 L, matt steel",
+                    "alt": "flo krish pedal bin, 9 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-s",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/073-krish-pedal-bin-9-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Light duty garbage bags, black S",
+                    "size": "20 bags per roll, 65 x 95 cm, 30 gallon",
+                    "alt": "flo light duty garbage bags, black s, 20 bags per roll, 65 x 95 cm, 30 gallon",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/074-light-duty-garbage-bags-black-s-20-bags-per-roll-65-x-95-cm-.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Light duty garbage bags, black XL",
+                    "size": "10 bags per roll, 105 x 130 cm",
+                    "alt": "flo light duty garbage bags, black xl, 10 bags per roll, 105 x 130 cm",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/075-light-duty-garbage-bags-black-xl-10-bags-per-roll-105-x-130-.webp",
                     "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
                 },
                 {
                     "name": "Luxe pedal bin",
-                    "size": "12 L, stainless steel",
+                    "size": "12 L, black, stainless steel",
+                    "alt": "flo luxe pedal bin, 12 L, black, stainless steel",
                     "code": "",
-                    "image": "/brands/flo/fl_bin2.webp",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/076-luxe-pedal-bin-12-l-black-stainless-steel.webp",
                     "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
                 },
                 {
-                    "name": "flopack round plates",
-                    "size": "10 inch, pack of 25",
+                    "name": "Luxe pedal bin",
+                    "size": "12 L, titanium grey, stainless steel",
+                    "alt": "flo luxe pedal bin, 12 L, titanium grey, stainless steel",
                     "code": "",
-                    "image": "/brands/flo/fl_plates.webp",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/077-luxe-pedal-bin-12-l-titanium-grey-stainless-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Luxe pedal bin",
+                    "size": "12 L, white, stainless steel",
+                    "alt": "flo luxe pedal bin, 12 L, white, stainless steel",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/078-luxe-pedal-bin-12-l-white-stainless-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Luxe pedal bin",
+                    "size": "20 L, black, stainless steel",
+                    "alt": "flo luxe pedal bin, 20 L, black, stainless steel",
+                    "code": "",
+                    "sizeGroup": "bin-l",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/079-luxe-pedal-bin-20-l-black-stainless-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Luxe pedal bin",
+                    "size": "20 L, matt steel",
+                    "alt": "flo luxe pedal bin, 20 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-l",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/080-luxe-pedal-bin-20-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Luxe pedal bin",
+                    "size": "30 L, matt steel",
+                    "alt": "flo luxe pedal bin, 30 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-l",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/081-luxe-pedal-bin-30-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Luxe pedal bin",
+                    "size": "5 L, black, stainless steel",
+                    "alt": "flo luxe pedal bin, 5 L, black, stainless steel",
+                    "code": "",
+                    "sizeGroup": "bin-s",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/082-luxe-pedal-bin-5-l-black-stainless-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Luxe pedal bin",
+                    "size": "5 L, matt steel",
+                    "alt": "flo luxe pedal bin, 5 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-s",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/083-luxe-pedal-bin-5-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Luxe pedal bin",
+                    "size": "8 L, matt steel",
+                    "alt": "flo luxe pedal bin, 8 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-s",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/084-luxe-pedal-bin-8-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Luxe pedal bin",
+                    "size": "8 L, titanium grey",
+                    "alt": "flo luxe pedal bin, 8 L, titanium grey",
+                    "code": "",
+                    "sizeGroup": "bin-s",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/085-luxe-pedal-bin-8-l-titanium-grey.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Luxe pedal bin",
+                    "size": "8 L, white, stainless steel",
+                    "alt": "flo luxe pedal bin, 8 L, white, stainless steel",
+                    "code": "",
+                    "sizeGroup": "bin-s",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/086-luxe-pedal-bin-8-l-white-stainless-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Manor pedal bin",
+                    "size": "10 L, milk white",
+                    "alt": "flo manor pedal bin, 10 L, milk white",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/087-manor-pedal-bin-10-l-milk-white.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Manor pedal bin",
+                    "size": "10 L, titanium grey",
+                    "alt": "flo manor pedal bin, 10 L, titanium grey",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/088-manor-pedal-bin-10-l-titanium-grey.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Manor pedal bin",
+                    "size": "15 L, milk white",
+                    "alt": "flo manor pedal bin, 15 L, milk white",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/089-manor-pedal-bin-15-l-milk-white.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Manor pedal bin",
+                    "size": "15 L, titanium grey",
+                    "alt": "flo manor pedal bin, 15 L, titanium grey",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/090-manor-pedal-bin-15-l-titanium-grey.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Marina pedal bin",
+                    "size": "12 L, black",
+                    "alt": "flo marina pedal bin, 12 L, black",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/091-marina-pedal-bin-12-l-black.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Marina pedal bin",
+                    "size": "12 L, bronze",
+                    "alt": "flo marina pedal bin, 12 L, bronze",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/092-marina-pedal-bin-12-l-bronze.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Marina pedal bin",
+                    "size": "12 L, champagne gold",
+                    "alt": "flo marina pedal bin, 12 L, champagne gold",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/093-marina-pedal-bin-12-l-champagne-gold.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Marina pedal bin",
+                    "size": "12 L, matt steel",
+                    "alt": "flo marina pedal bin, 12 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/094-marina-pedal-bin-12-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Marina pedal bin",
+                    "size": "9 L, black",
+                    "alt": "flo marina pedal bin, 9 L, black",
+                    "code": "",
+                    "sizeGroup": "bin-s",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/095-marina-pedal-bin-9-l-black.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Marina pedal bin",
+                    "size": "9 L, bronze",
+                    "alt": "flo marina pedal bin, 9 L, bronze",
+                    "code": "",
+                    "sizeGroup": "bin-s",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/096-marina-pedal-bin-9-l-bronze.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Marina pedal bin",
+                    "size": "9 L, champagne gold",
+                    "alt": "flo marina pedal bin, 9 L, champagne gold",
+                    "code": "",
+                    "sizeGroup": "bin-s",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/097-marina-pedal-bin-9-l-champagne-gold.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Marina pedal bin",
+                    "size": "9 L, matt steel",
+                    "alt": "flo marina pedal bin, 9 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-s",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/098-marina-pedal-bin-9-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Marvel pedal bin",
+                    "size": "12 L, matt steel",
+                    "alt": "flo marvel pedal bin, 12 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/099-marvel-pedal-bin-12-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Marvel pedal bin",
+                    "size": "12 L, titanium grey",
+                    "alt": "flo marvel pedal bin, 12 L, titanium grey",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/100-marvel-pedal-bin-12-l-titanium-grey.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Marvel pedal bin",
+                    "size": "20 L, matt steel",
+                    "alt": "flo marvel pedal bin, 20 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-l",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/101-marvel-pedal-bin-20-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Marvel pedal bin",
+                    "size": "30 L, matt steel",
+                    "alt": "flo marvel pedal bin, 30 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-l",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/102-marvel-pedal-bin-30-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Marvel pedal bin",
+                    "size": "6 L, matt steel",
+                    "alt": "flo marvel pedal bin, 6 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-s",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/103-marvel-pedal-bin-6-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Marvel pedal bin",
+                    "size": "8 L, matt steel",
+                    "alt": "flo marvel pedal bin, 8 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-s",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/104-marvel-pedal-bin-8-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Marvel pedal bin",
+                    "size": "8 L, titanium grey",
+                    "alt": "flo marvel pedal bin, 8 L, titanium grey",
+                    "code": "",
+                    "sizeGroup": "bin-s",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/105-marvel-pedal-bin-8-l-titanium-grey.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Serene pedal bin",
+                    "size": "12 L, black",
+                    "alt": "flo serene pedal bin, 12 L, black",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/106-serene-pedal-bin-12-l-black.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Serene pedal bin",
+                    "size": "12 L, matt steel",
+                    "alt": "flo serene pedal bin, 12 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-m",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/107-serene-pedal-bin-12-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Serene pedal bin",
+                    "size": "6 L, black",
+                    "alt": "flo serene pedal bin, 6 L, black",
+                    "code": "",
+                    "sizeGroup": "bin-s",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/108-serene-pedal-bin-6-l-black.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Serene pedal bin",
+                    "size": "6 L, matt steel",
+                    "alt": "flo serene pedal bin, 6 L, matt steel",
+                    "code": "",
+                    "sizeGroup": "bin-s",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/109-serene-pedal-bin-6-l-matt-steel.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Light duty garbage bags, black M",
+                    "size": "20 bags per roll, 80 x 110 cm, pack of 20",
+                    "alt": "flo light duty garbage bags, black m, 20 bags per roll, 80 x 110 cm, pack of 20",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/110-light-duty-garbage-bags-black-m-20-bags-per-roll-80-x-110-cm.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Light duty garbage bags, black S",
+                    "size": "20 bags per roll, 65 x 95 cm, 30 gallon, pack of 20",
+                    "alt": "flo light duty garbage bags, black s, 20 bags per roll, 65 x 95 cm, 30 gallon, pack of 20",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/111-light-duty-garbage-bags-black-s-20-bags-per-roll-65-x-95-cm-.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Light duty garbage bags, black XL",
+                    "size": "10 bags per roll, 105 x 130 cm, pack of 20",
+                    "alt": "flo light duty garbage bags, black xl, 10 bags per roll, 105 x 130 cm, pack of 20",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/112-light-duty-garbage-bags-black-xl-10-bags-per-roll-105-x-130-.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Light duty garbage bags, white XXS",
+                    "size": "50 bags per roll, 45 x 55 cm, 5 gallon, pack of 20",
+                    "alt": "flo light duty garbage bags, white xxs, 50 bags per roll, 45 x 55 cm, 5 gallon, pack of 20",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Bins and bags",
+                    "image": "/brands/flo/range/113-light-duty-garbage-bags-white-xxs-50-bags-per-roll-45-x-55-c.webp",
+                    "link": "https://www.amazon.ae/stores/page/E3A19D78-9827-416B-8DF9-68CAEE062027"
+                },
+                {
+                    "name": "Aluminium foil, 30 cm",
+                    "size": "20 micron, 2 kg",
+                    "alt": "flo aluminium foil, 30 cm, 20 micron, 2 kg",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/114-aluminium-foil-30-cm-20-micron-2-kg.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Aluminium foil, 45 cm",
+                    "size": "20 micron, 1 kg",
+                    "alt": "flo aluminium foil, 45 cm, 20 micron, 1 kg",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/115-aluminium-foil-45-cm-20-micron-1-kg.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Aluminium foil, 45 cm",
+                    "size": "20 micron, 1.5 kg",
+                    "alt": "flo aluminium foil, 45 cm, 20 micron, 1.5 kg",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/116-aluminium-foil-45-cm-20-micron-1-5-kg.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Aluminium foil, 45 cm",
+                    "size": "20 micron, 2.5 kg",
+                    "alt": "flo aluminium foil, 45 cm, 20 micron, 2.5 kg",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/117-aluminium-foil-45-cm-20-micron-2-5-kg.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Cling film, 30 cm",
+                    "size": "1 kg",
+                    "alt": "flo cling film, 30 cm, 1 kg",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/118-cling-film-30-cm-1-kg.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Cling film, 30 cm",
+                    "size": "1.5 kg",
+                    "alt": "flo cling film, 30 cm, 1.5 kg",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/119-cling-film-30-cm-1-5-kg.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Cling film, 30 cm",
+                    "size": "2 kg",
+                    "alt": "flo cling film, 30 cm, 2 kg",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/120-cling-film-30-cm-2-kg.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Cling film, 45 cm",
+                    "size": "1 kg",
+                    "alt": "flo cling film, 45 cm, 1 kg",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/121-cling-film-45-cm-1-kg.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Cling film, 45 cm",
+                    "size": "1.5 kg",
+                    "alt": "flo cling film, 45 cm, 1.5 kg",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/122-cling-film-45-cm-1-5-kg.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Cling film, 45 cm",
+                    "size": "2.5 kg",
+                    "alt": "flo cling film, 45 cm, 2.5 kg",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/123-cling-film-45-cm-2-5-kg.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Aluminium foil, 30 cm",
+                    "size": "20 micron, 1 kg, pack of 6",
+                    "alt": "flo aluminium foil, 30 cm, 20 micron, 1 kg, pack of 6",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/124-aluminium-foil-30-cm-20-micron-1-kg-pack-of-6.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Aluminium foil, 30 cm",
+                    "size": "20 micron, 1.5 kg, pack of 6",
+                    "alt": "flo aluminium foil, 30 cm, 20 micron, 1.5 kg, pack of 6",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/125-aluminium-foil-30-cm-20-micron-1-5-kg-pack-of-6.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Aluminium foil, 30 cm",
+                    "size": "20 micron, 2 kg, pack of 6",
+                    "alt": "flo aluminium foil, 30 cm, 20 micron, 2 kg, pack of 6",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/126-aluminium-foil-30-cm-20-micron-2-kg-pack-of-6.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Aluminium foil, 45 cm",
+                    "size": "20 micron, 1 kg, pack of 6",
+                    "alt": "flo aluminium foil, 45 cm, 20 micron, 1 kg, pack of 6",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/127-aluminium-foil-45-cm-20-micron-1-kg-pack-of-6.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Aluminium foil, 45 cm",
+                    "size": "20 micron, 1.5 kg, pack of 6",
+                    "alt": "flo aluminium foil, 45 cm, 20 micron, 1.5 kg, pack of 6",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/128-aluminium-foil-45-cm-20-micron-1-5-kg-pack-of-6.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Aluminium foil, 45 cm",
+                    "size": "20 micron, 2.5 kg, pack of 6",
+                    "alt": "flo aluminium foil, 45 cm, 20 micron, 2.5 kg, pack of 6",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/129-aluminium-foil-45-cm-20-micron-2-5-kg-pack-of-6.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Bagasse bowl, Classic",
+                    "size": "16 oz, pack of 25",
+                    "alt": "flo bagasse bowl, classic, 16 oz, pack of 25",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/130-bagasse-bowl-classic-16-oz-pack-of-25.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Bagasse bowl, Classic",
+                    "size": "16 oz, pack of 500",
+                    "alt": "flo bagasse bowl, classic, 16 oz, pack of 500",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/131-bagasse-bowl-classic-16-oz-pack-of-500.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Bagasse bowl, Classic",
+                    "size": "7 oz, pack of 25",
+                    "alt": "flo bagasse bowl, classic, 7 oz, pack of 25",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/132-bagasse-bowl-classic-7-oz-pack-of-25.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Bagasse bowl, Classic",
+                    "size": "7 oz, pack of 500",
+                    "alt": "flo bagasse bowl, classic, 7 oz, pack of 500",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/133-bagasse-bowl-classic-7-oz-pack-of-500.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Bagasse bowl, Classic",
+                    "size": "8 oz, pack of 25",
+                    "alt": "flo bagasse bowl, classic, 8 oz, pack of 25",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/134-bagasse-bowl-classic-8-oz-pack-of-25.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Bagasse bowl, Classic",
+                    "size": "8 oz, pack of 500",
+                    "alt": "flo bagasse bowl, classic, 8 oz, pack of 500",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/135-bagasse-bowl-classic-8-oz-pack-of-500.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Bagasse bowl, Eco Smile",
+                    "size": "12 oz, pack of 500",
+                    "alt": "flo bagasse bowl, eco smile, 12 oz, pack of 500",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/136-bagasse-bowl-eco-smile-12-oz-pack-of-500.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Bagasse bowl, Eco Smile",
+                    "size": "6 oz, pack of 25",
+                    "alt": "flo bagasse bowl, eco smile, 6 oz, pack of 25",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/137-bagasse-bowl-eco-smile-6-oz-pack-of-25.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Bagasse bowl, Eco Smile",
+                    "size": "6 oz, pack of 500",
+                    "alt": "flo bagasse bowl, eco smile, 6 oz, pack of 500",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/138-bagasse-bowl-eco-smile-6-oz-pack-of-500.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Bagasse plain plate, Eco Smile",
+                    "size": "10 inch, pack of 25",
+                    "alt": "flo bagasse plain plate, eco smile, 10 inch, pack of 25",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/139-bagasse-plain-plate-eco-smile-10-inch-pack-of-25.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Bagasse plain plate, Eco Smile",
+                    "size": "10 inch, pack of 500",
+                    "alt": "flo bagasse plain plate, eco smile, 10 inch, pack of 500",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/140-bagasse-plain-plate-eco-smile-10-inch-pack-of-500.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Bagasse plain plate, Eco Smile",
+                    "size": "7 inch, pack of 1000",
+                    "alt": "flo bagasse plain plate, eco smile, 7 inch, pack of 1000",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/141-bagasse-plain-plate-eco-smile-7-inch-pack-of-1000.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Bagasse plain plate, Eco Smile",
+                    "size": "7 inch, pack of 25",
+                    "alt": "flo bagasse plain plate, eco smile, 7 inch, pack of 25",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/142-bagasse-plain-plate-eco-smile-7-inch-pack-of-25.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Bagasse plain plate, Eco Smile",
+                    "size": "9 inch, pack of 25",
+                    "alt": "flo bagasse plain plate, eco smile, 9 inch, pack of 25",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/143-bagasse-plain-plate-eco-smile-9-inch-pack-of-25.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Bagasse plain plate, Eco Smile",
+                    "size": "9 inch, pack of 500",
+                    "alt": "flo bagasse plain plate, eco smile, 9 inch, pack of 500",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/144-bagasse-plain-plate-eco-smile-9-inch-pack-of-500.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Cling film, 30 cm",
+                    "size": "1 kg, pack of 6",
+                    "alt": "flo cling film, 30 cm, 1 kg, pack of 6",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/145-cling-film-30-cm-1-kg-pack-of-6.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Cling film, 30 cm",
+                    "size": "1.5 kg, pack of 6",
+                    "alt": "flo cling film, 30 cm, 1.5 kg, pack of 6",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/146-cling-film-30-cm-1-5-kg-pack-of-6.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Cling film, 30 cm",
+                    "size": "2 kg, pack of 6",
+                    "alt": "flo cling film, 30 cm, 2 kg, pack of 6",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/147-cling-film-30-cm-2-kg-pack-of-6.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Cling film, 45 cm",
+                    "size": "1 kg, pack of 6",
+                    "alt": "flo cling film, 45 cm, 1 kg, pack of 6",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/148-cling-film-45-cm-1-kg-pack-of-6.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Cling film, 45 cm",
+                    "size": "1.5 kg, pack of 6",
+                    "alt": "flo cling film, 45 cm, 1.5 kg, pack of 6",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/149-cling-film-45-cm-1-5-kg-pack-of-6.webp",
+                    "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
+                },
+                {
+                    "name": "Cling film, 45 cm",
+                    "size": "2.5 kg, pack of 6",
+                    "alt": "flo cling film, 45 cm, 2.5 kg, pack of 6",
+                    "code": "",
+                    "sizeGroup": "other",
+                    "category": "Disposables",
+                    "image": "/brands/flo/range/149-cling-film-45-cm-1-5-kg-pack-of-6.webp",
                     "link": "https://www.amazon.ae/stores/page/82B0738A-85AB-46AF-9464-17DE54E33E39"
                 }
             ],
-            "note": "Pack sizes and variants as listed on the flo Amazon store. Trade customers can order by carton."
+            "note": "Pack sizes and variants as listed on the flo Amazon store. Trade customers can order by carton.",
+            "filters": true
         },
         {
             "id": "business",
@@ -333,7 +1806,7 @@
             "anchor": "enquiry",
             "layout": "split",
             "title": "Get trade pricing",
-            "subtitle": "Tell us what you need and roughly how much you use each month. We reply on WhatsApp with carton pricing and delivery terms.",
+            "subtitle": "Tell us what you need and roughly how much you use each month. We reply with carton pricing and order terms.",
             "businessTypes": [
                 "Supermarket or grocery",
                 "Hotel or apartments",
@@ -351,8 +1824,8 @@
                 "Disposables"
             ],
             "volumeUnit": "cartons",
-            "buttonLabel": "Send on WhatsApp",
-            "successText": "Thank you. WhatsApp opens in a new tab with your enquiry filled in."
+            "buttonLabel": "Send inquiry",
+            "successText": "Thank you. We will reply with pricing soon."
         },
         {
             "id": "amazon",
