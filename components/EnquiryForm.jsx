@@ -7,6 +7,7 @@ export default function EnquiryForm({ brand, brandName, whatsapp, section }) {
   const volumes = [`Under 10 ${unit}`, `10 to 50 ${unit}`, `50 to 200 ${unit}`, `More than 200 ${unit}`, 'Not sure yet'];
   const [f, setF] = useState({ name: '', company: '', phone: '', businessType: types[0], products: [], volume: volumes[0], notes: '' });
   const [msg, setMsg] = useState({ text: '', err: false });
+  const [busy, setBusy] = useState(false);
   const set = (k) => (e) => setF({ ...f, [k]: e.target.value });
   const toggle = (p) => setF({ ...f, products: f.products.includes(p) ? f.products.filter((x) => x !== p) : [...f.products, p] });
 
@@ -24,18 +25,28 @@ export default function EnquiryForm({ brand, brandName, whatsapp, section }) {
     return true;
   };
 
-  const submit = (e) => {
+  const submit = async (e) => {
     e.preventDefault();
-    if (!valid()) return;
-    // Save the enquiry to the admin inbox, then open WhatsApp with it filled in.
+    if (busy || !valid()) return;
+    setBusy(true);
+    setMsg({ text: '', err: false });
     try {
-      fetch('/api/enquiry', {
+      const r = await fetch('/api/enquiry', {
         method: 'POST',
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ ...f, brand }),
-        keepalive: true,
-      }).catch(() => {});
-    } catch {}
+      });
+      if (!r.ok) {
+        const j = await r.json().catch(() => ({}));
+        setMsg({ text: j.error || 'Could not submit enquiry. Please try again.', err: true });
+        setBusy(false);
+        return;
+      }
+    } catch {
+      setMsg({ text: 'Network error. Please try again.', err: true });
+      setBusy(false);
+      return;
+    }
     if (whatsapp) {
       const a = document.createElement('a');
       a.href = `https://wa.me/${whatsapp}?text=${encodeURIComponent(text())}`;
@@ -45,7 +56,9 @@ export default function EnquiryForm({ brand, brandName, whatsapp, section }) {
       a.click();
       a.remove();
     }
+    setF({ name: '', company: '', phone: '', businessType: types[0], products: [], volume: volumes[0], notes: '' });
     setMsg({ text: section.successText || 'Thank you. We will be in touch.', err: false });
+    setBusy(false);
   };
 
   const copy = async () => {
@@ -86,7 +99,7 @@ export default function EnquiryForm({ brand, brandName, whatsapp, section }) {
       ) : null}
       <label>Message (optional)<textarea value={f.notes} onChange={set('notes')} placeholder="Products, sizes and how often you order" /></label>
       <div className="fa">
-        <button className="btn btn-a" type="submit">{section.buttonLabel || 'Send inquiry'}</button>
+        <button className="btn btn-a" type="submit" disabled={busy}>{busy ? 'Sending…' : (section.buttonLabel || 'Send inquiry')}</button>
         <button className="btn btn-o" type="button" onClick={copy}>Copy enquiry</button>
         <span className={`msg ${msg.err ? 'err' : ''}`} aria-live="polite">{msg.text}</span>
       </div>

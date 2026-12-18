@@ -248,6 +248,9 @@ body{margin:0}
 .site .chk input:checked+span{background:var(--a);border-color:var(--a);color:#fff}
 .site .chk input:focus-visible+span{outline:3px solid var(--a);outline-offset:2px}
 .site .fa{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.site .form .btn-a{background:var(--a);color:#fff;border-color:var(--a)}
+.site .form .btn-o{color:var(--a);border-color:var(--a)}
+.site .form .btn-o:hover{background:var(--tint)}
 .site .msg{font-size:14px;color:var(--mute)}.site .msg.err{color:#b42318}
 
 /* footer */

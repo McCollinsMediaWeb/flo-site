@@ -1,5 +1,5 @@
 import { isBrand } from '@/lib/brands';
-import { saveEnquiry } from '@/lib/store';
+import { appendEnquiryToSheet } from '@/lib/sheets';
 
 const clip = (v, n = 500) => String(v ?? '').slice(0, n);
 
@@ -13,12 +13,16 @@ export async function POST(req) {
     company: clip(b.company, 160),
     phone: clip(b.phone, 40),
     businessType: clip(b.businessType, 80),
-    emirate: clip(b.emirate, 40),
     products: Array.isArray(b.products) ? b.products.slice(0, 30).map((p) => clip(p, 80)) : [],
     volume: clip(b.volume, 60),
     notes: clip(b.notes, 2000),
     createdAt: new Date().toISOString(),
   };
-  try { await saveEnquiry(e); } catch (err) { console.error(err); }
-  return Response.json({ ok: true });
+  try {
+    await appendEnquiryToSheet(e);
+    return Response.json({ ok: true });
+  } catch (err) {
+    console.error('Google Sheet enquiry error:', err);
+    return Response.json({ error: 'Could not submit enquiry right now.' }, { status: 500 });
+  }
 }
