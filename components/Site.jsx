@@ -43,7 +43,7 @@ function Hero({ s, site, enquiryId }) {
     const mob = s.mobileBanner || s.desktopBanner;
     let picture = null;
     if (desk || mob) {
-      const { props: { srcSet: mobSrcSet } } = getImageProps({
+      const { props: { src: mobSrc, srcSet: mobSrcSet } } = getImageProps({
         src: mob,
         alt: '',
         width: 1000,
@@ -61,7 +61,7 @@ function Hero({ s, site, enquiryId }) {
       });
       picture = (
         <picture className="hero-media">
-          {mob ? <source media="(max-width: 1099px)" srcSet={mobSrcSet} /> : null}
+          {mob ? <source media="(max-width: 1099px)" srcSet={mobSrcSet || mobSrc || mob} /> : null}
           <img {...deskProps} alt="" style={undefined} />
         </picture>
       );
