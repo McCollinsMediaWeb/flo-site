@@ -22,8 +22,6 @@ const CATEGORY_FILTERS = [
   { value: 'Disposables', label: 'Disposables' },
 ];
 
-const isExternal = (u) => /^https?:\/\//i.test(u || '');
-
 export default function RangeSection({ s }) {
   const [size, setSize] = useState('all');
   const [category, setCategory] = useState('all');
@@ -115,10 +113,10 @@ export default function RangeSection({ s }) {
                   <Image
                     src={p.image}
                     alt={p.alt || p.name}
-                    width={240}
-                    height={180}
+                    width={400}
+                    height={400}
                     style={{ width: 'auto', height: 'auto', maxHeight: '92%', maxWidth: '90%' }}
-                    unoptimized={isExternal(p.image)}
+                    unoptimized
                   />
                 ) : null}
                 <i />

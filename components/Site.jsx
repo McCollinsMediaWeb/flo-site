@@ -7,7 +7,6 @@ import Parallax from './Parallax';
 import RangeSection from './RangeSection';
 
 const yes = (v, d = true) => (v === undefined || v === '' ? d : v === 'yes' || v === true);
-const isExternal = (u) => /^https?:\/\//i.test(u || '');
 
 function fontHref(font) {
   const f = encodeURIComponent(font || 'Inter').replace(/%20/g, '+');
@@ -49,8 +48,7 @@ function Hero({ s, site, enquiryId }) {
         alt: '',
         width: 1000,
         height: 1200,
-        sizes: '100vw',
-        unoptimized: isExternal(mob),
+        unoptimized: true,
         priority: true,
       });
       const { props: deskProps } = getImageProps({
@@ -58,8 +56,7 @@ function Hero({ s, site, enquiryId }) {
         alt: '',
         width: 1920,
         height: 1080,
-        sizes: '100vw',
-        unoptimized: isExternal(desk),
+        unoptimized: true,
         priority: true,
       });
       picture = (
@@ -124,9 +121,9 @@ function Categories({ s }) {
                   <Image
                     src={c.image}
                     alt=""
-                    width={s.layout === 'tiles' ? 400 : 120}
-                    height={s.layout === 'tiles' ? 300 : 120}
-                    unoptimized={isExternal(c.image)}
+                    width={s.layout === 'tiles' ? 1200 : 120}
+                    height={s.layout === 'tiles' ? 900 : 120}
+                    unoptimized
                   />
                 ) : (
                   <span className="ph" aria-hidden="true">{(c.name || '').slice(0, 1)}</span>
@@ -274,7 +271,7 @@ export default function Site({ site, preview = false }) {
                   width={120}
                   height={Number(site.logoHeight) || 40}
                   style={{ height: `${site.logoHeight || 36}px`, width: 'auto' }}
-                  unoptimized={isExternal(site.logo)}
+                  unoptimized
                   priority
                 />
               ) : (
@@ -315,7 +312,7 @@ export default function Site({ site, preview = false }) {
               width={100}
               height={Math.max(20, (site.logoHeight || 36) - 6)}
               style={{ height: `${Math.max(20, (site.logoHeight || 36) - 6)}px`, width: 'auto' }}
-              unoptimized={isExternal(site.logo)}
+              unoptimized
             />
           ) : (
             <b>{site.name}</b>
