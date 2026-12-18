@@ -1,7 +1,13 @@
+import Image, { getImageProps } from 'next/image';
+import Link from 'next/link';
+import CategoryLink from './CategoryLink';
 import EnquiryForm from './EnquiryForm';
+import FeaturedCarousel from './FeaturedCarousel';
 import Parallax from './Parallax';
+import RangeSection from './RangeSection';
 
 const yes = (v, d = true) => (v === undefined || v === '' ? d : v === 'yes' || v === true);
+const isExternal = (u) => /^https?:\/\//i.test(u || '');
 
 function fontHref(font) {
   const f = encodeURIComponent(font || 'Inter').replace(/%20/g, '+');
@@ -26,7 +32,7 @@ function Hero({ s, site, enquiryId }) {
       {s.arabic ? <p className="ar" lang="ar" dir="rtl">{s.arabic}</p> : null}
       {s.lede ? <p className="sub lede">{s.lede}</p> : null}
       <div className="btns">
-        {s.primaryLabel ? <a className="btn btn-a" href={`#${enquiryId}`}>{s.primaryLabel}</a> : null}
+        {s.primaryLabel ? <Link className="btn btn-a" href={`#${enquiryId}`}>{s.primaryLabel}</Link> : null}
         {s.secondaryLabel ? (
           <a className="btn btn-o" href={s.secondaryLink || site.amazonStore || '#'} target="_blank" rel="noopener">{s.secondaryLabel}</a>
         ) : null}
@@ -36,14 +42,36 @@ function Hero({ s, site, enquiryId }) {
   if (s.layout === 'banner') {
     const desk = s.desktopBanner || s.mobileBanner;
     const mob = s.mobileBanner || s.desktopBanner;
+    let picture = null;
+    if (desk || mob) {
+      const { props: { srcSet: mobSrcSet } } = getImageProps({
+        src: mob,
+        alt: '',
+        width: 1000,
+        height: 1200,
+        sizes: '100vw',
+        unoptimized: isExternal(mob),
+        priority: true,
+      });
+      const { props: deskProps } = getImageProps({
+        src: desk,
+        alt: '',
+        width: 1920,
+        height: 1080,
+        sizes: '100vw',
+        unoptimized: isExternal(desk),
+        priority: true,
+      });
+      picture = (
+        <picture className="hero-media">
+          {mob ? <source media="(max-width: 1099px)" srcSet={mobSrcSet} /> : null}
+          <img {...deskProps} alt="" style={undefined} />
+        </picture>
+      );
+    }
     return (
       <div className="hero-banner">
-        {(desk || mob) ? (
-          <picture className="hero-media">
-            {mob ? <source media="(max-width: 899px)" srcSet={mob} /> : null}
-            <img src={desk} alt="" />
-          </picture>
-        ) : null}
+        {picture}
         <div className="wrap hero-inner">{copy}</div>
       </div>
     );
@@ -79,6 +107,10 @@ function Facts({ s }) {
   );
 }
 
+function Featured({ s }) {
+  return <FeaturedCarousel slides={s.slides || []} />;
+}
+
 function Categories({ s }) {
   return (
     <div className="wrap">
@@ -87,7 +119,19 @@ function Categories({ s }) {
         {(s.items || []).map((c, i) => {
           const inner = (
             <>
-              {s.layout !== 'text' ? (c.image ? <img src={c.image} alt="" loading="lazy" /> : <span className="ph" aria-hidden="true">{(c.name || '').slice(0, 1)}</span>) : null}
+              {s.layout !== 'text' ? (
+                c.image ? (
+                  <Image
+                    src={c.image}
+                    alt=""
+                    width={s.layout === 'tiles' ? 400 : 120}
+                    height={s.layout === 'tiles' ? 300 : 120}
+                    unoptimized={isExternal(c.image)}
+                  />
+                ) : (
+                  <span className="ph" aria-hidden="true">{(c.name || '').slice(0, 1)}</span>
+                )
+              ) : null}
               <div className="cat-b">
                 <b>{c.name}</b>
                 {c.desc ? <span>{c.desc}</span> : null}
@@ -96,11 +140,10 @@ function Categories({ s }) {
             </>
           );
           if (!c.link) return <div className="cat" key={i}>{inner}</div>;
-          const ext = /^https?:\/\//i.test(c.link);
           return (
-            <a className="cat" key={i} href={c.link} target={ext ? '_blank' : undefined} rel={ext ? 'noopener' : undefined}>
+            <CategoryLink className="cat" key={i} href={c.link} filter={c.filter}>
               {inner}
-            </a>
+            </CategoryLink>
           );
         })}
       </div>
@@ -109,23 +152,7 @@ function Categories({ s }) {
 }
 
 function Products({ s }) {
-  return (
-    <div className="wrap">
-      <Head s={s} />
-      <div className={`rg card-${s.cardStyle || 'plain'}`} style={{ '--cols': s.layout || '4' }}>
-        {(s.items || []).map((p, i) => (
-          <a className="card" key={i} href={p.link || '#'} target={p.link ? '_blank' : undefined} rel="noopener">
-            <div className="shot">{p.image ? <img src={p.image} alt={p.name} loading="lazy" /> : null}<i /></div>
-            {p.code ? <small className="code">{p.code}</small> : null}
-            <b>{p.name}</b>
-            {p.size ? <span>{p.size}</span> : null}
-            {p.link && s.linkLabel ? <em>{s.linkLabel}</em> : null}
-          </a>
-        ))}
-      </div>
-      {s.note ? <p className="note">{s.note}</p> : null}
-    </div>
-  );
+  return <RangeSection s={s} />;
 }
 
 function Lists({ s }) {
@@ -217,7 +244,7 @@ function Enquiry({ s, site }) {
   );
 }
 
-const RENDER = { hero: Hero, facts: Facts, categories: Categories, products: Products, lists: Lists, text: Text, table: Table, cta: Cta, enquiry: Enquiry };
+const RENDER = { hero: Hero, facts: Facts, featured: Featured, categories: Categories, products: Products, lists: Lists, text: Text, table: Table, cta: Cta, enquiry: Enquiry };
 
 export default function Site({ site, preview = false }) {
   const t = site.theme || {};
@@ -239,13 +266,25 @@ export default function Site({ site, preview = false }) {
       {yes(nav.show) ? (
         <nav className={`nav ${yes(nav.sticky) ? 'sticky' : ''}`}>
           <div className="wrap nv">
-            <a href="#top" aria-label={site.name}>
-              {site.logo ? <img src={site.logo} alt={site.name} style={{ height: `${site.logoHeight || 36}px` }} /> : <b className="wordmark">{site.name}</b>}
-            </a>
+            <Link href="#top" aria-label={site.name}>
+              {site.logo ? (
+                <Image
+                  src={site.logo}
+                  alt={site.name}
+                  width={120}
+                  height={Number(site.logoHeight) || 40}
+                  style={{ height: `${site.logoHeight || 36}px`, width: 'auto' }}
+                  unoptimized={isExternal(site.logo)}
+                  priority
+                />
+              ) : (
+                <b className="wordmark">{site.name}</b>
+              )}
+            </Link>
             <div className="nl">
-              {menu.map((m) => (<a key={m.id} href={`#${m.anchor}`}>{m.menuLabel || m.title || m.anchor}</a>))}
+              {menu.map((m) => (<Link key={m.id} href={`#${m.anchor}`}>{m.menuLabel || m.title || m.anchor}</Link>))}
               {nav.amazonLabel && site.amazonStore ? <a href={site.amazonStore} target="_blank" rel="noopener">{nav.amazonLabel}</a> : null}
-              {nav.cta ? <a className="btn btn-a" href={`#${enquiryId}`}>{nav.cta}</a> : null}
+              {nav.cta ? <Link className="btn btn-a" href={`#${enquiryId}`}>{nav.cta}</Link> : null}
             </div>
           </div>
         </nav>
@@ -255,7 +294,13 @@ export default function Site({ site, preview = false }) {
           const C = RENDER[s.type];
           if (!C) return null;
           return (
-            <section key={s.id} id={s.anchor || s.id} className={`band t-${s.type} bg-${s.background || 'white'} pad-${s.padding || 'normal'}${s.type === 'hero' && s.layout === 'banner' ? ' band-banner' : ''}`}>
+            <section
+              key={s.id}
+              id={s.anchor || s.id}
+              className={`band t-${s.type} bg-${s.background || 'white'} pad-${s.padding || 'normal'}${s.type === 'hero' && s.layout === 'banner' ? ' band-banner' : ''}`}
+              aria-label={s.ariaLabel || undefined}
+              aria-roledescription={s.type === 'featured' ? 'carousel' : undefined}
+            >
               <C s={s} site={site} enquiryId={enquiryId} />
             </section>
           );
@@ -263,7 +308,18 @@ export default function Site({ site, preview = false }) {
       </main>
       <footer className="foot">
         <div className="wrap ft">
-          {site.logo ? <img src={site.logo} alt={site.name} style={{ height: `${Math.max(20, (site.logoHeight || 36) - 6)}px` }} /> : <b>{site.name}</b>}
+          {site.logo ? (
+            <Image
+              src={site.logo}
+              alt={site.name}
+              width={100}
+              height={Math.max(20, (site.logoHeight || 36) - 6)}
+              style={{ height: `${Math.max(20, (site.logoHeight || 36) - 6)}px`, width: 'auto' }}
+              unoptimized={isExternal(site.logo)}
+            />
+          ) : (
+            <b>{site.name}</b>
+          )}
           {site.footer?.text ? <span>{site.footer.text}</span> : null}
           {yes(site.footer?.showAmazon) && site.amazonStore ? <a href={site.amazonStore} target="_blank" rel="noopener">Amazon.ae store</a> : null}
         </div>
